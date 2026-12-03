@@ -23,5 +23,5 @@ Yazılım, finans, tıp ve donanım dünyasından farklı alanlara ilgi duyuyor;
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mythwran&show_icons=true&theme=transparent&hide_border=true" alt="Mythwran GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mythwran&theme=transparent" alt="Mythwran GitHub Stats" />
 </p>
