@@ -14,7 +14,7 @@ Yazılım, finans, tıp ve donanım dünyasından farklı alanlara ilgi duyuyor;
 #### 🛠️ Diller & İlgi Alanları
 
 - **Diller:** Python, C#, C++, Rust
-- **İlgi Alanları:** Veri analizi, algoritmik alım-satım sistemleri, gömülü sistemler, yapay zeka destekli geliştirme ve otomasyon araçları
+- **İlgi Alanları:** Tıp, Veri analizi, algoritmik alım-satım sistemleri, gömülü sistemler, yapay zeka destekli geliştirme ve otomasyon araçları
 
 #### 📌 Durum
 
